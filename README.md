@@ -75,3 +75,4 @@ Yes. The driver re-enumerates the device on wake and replug, and the tray icon s
 Clip Studio and Tabmate are trademarks of CELSYS, Inc. This driver is an independent Windows utility and is not affiliated with or endorsed by CELSYS. Clip Studio Paint is required for the default button map to target its brush, zoom, and undo controls.
 
 <!-- m:84864f8dfa -->
+
